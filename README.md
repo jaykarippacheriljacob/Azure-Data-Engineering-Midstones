@@ -9,7 +9,7 @@ Each midstone is a small end-to-end task with its own folder and README.
 
 | # | Topic | Key skills | Completed |
 |---|---|---|---|
-| 01 | _topic_ | _skills_ | _Mon YYYY_ |
+| 01 | [Scope it: data plan for six business questions](01-scope-it/) | Requirements scoping, joins, metric definitions | 20 Nov 2026 |
 | 02 | _topic_ | _skills_ | _Mon YYYY_ |
 | 03 | _topic_ | _skills_ | _Mon YYYY_ |
 | 04 | _topic_ | _skills_ | _Mon YYYY_ |
@@ -25,14 +25,14 @@ Each midstone is a small end-to-end task with its own folder and README.
 ```
 NN-topic/
 ├── README.md        problem, approach, decisions, results
-├── <notebook>.ipynb
-└── screenshots/
+├── code             notebooks or .py files
+└── screenshots/     optional
 ```
 
 ## Notes
 
 - Midstone briefs and datasets belong to Intellea and are not included. Each folder holds my own code and write-up.
-- The code is my own; the course assistant gave hints only.
+- Graded work is my own; the course assistant gives hints only. Practice files written with AI help say so at the top.
 - No credentials or tokens are stored in this repo.
 
 ## Next
