@@ -10,7 +10,7 @@ Each midstone is a small end-to-end task with its own folder and README.
 | # | Topic | Key skills | Completed |
 |---|---|---|---|
 | 01 | [Scope it: data plan for six business questions](01-scope-it/) | Requirements scoping, joins, metric definitions | 20 Nov 2026 |
-| 02 | _topic_ | _skills_ | _Mon YYYY_ |
+| 02 | [Prepare the data: profiling messy order data](02-prepare-the-data/) | Pandas, data profiling, data quality checks | 23 Nov 2026 |
 | 03 | _topic_ | _skills_ | _Mon YYYY_ |
 | 04 | _topic_ | _skills_ | _Mon YYYY_ |
 | 05 | _topic_ | _skills_ | _Mon YYYY_ |
