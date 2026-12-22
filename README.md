@@ -11,7 +11,7 @@ Each midstone is a small end-to-end task with its own folder and README.
 |---|---|---|---|
 | 01 | [Scope it: data plan for six business questions](01-scope-it/) | Requirements scoping, joins, metric definitions | 20 Nov 2026 |
 | 02 | [Prepare the data: profiling messy order data](02-prepare-the-data/) | Pandas, data profiling, data quality checks | 23 Nov 2026 |
-| 03 | _topic_ | _skills_ | _Mon YYYY_ |
+| 03 | [Clean one day: deduplicate, filter and fix formats](03-clean-one-day/) | Pandas, data cleaning, date parsing, validation | 24 Nov 2026 |
 | 04 | _topic_ | _skills_ | _Mon YYYY_ |
 | 05 | _topic_ | _skills_ | _Mon YYYY_ |
 | 06 | _topic_ | _skills_ | _Mon YYYY_ |
