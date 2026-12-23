@@ -3,7 +3,7 @@
 10 pipeline projects I built during a full-time Azure Data Engineering programme at Intellea (Oct 2026 – present).
 Each midstone is a small end-to-end task with its own folder and README.
 
-**Stack:** Python · Pandas · SQL · PySpark · Databricks · Delta Lake · Structured Streaming · Auto Loader · Airflow · Azure Data Factory
+**Stack:** Python · Pandas · SQL · PySpark · Databricks · Unity Catalog · Delta Lake · Structured Streaming · Auto Loader · Airflow · Azure Data Factory
 
 ## Midstones
 
@@ -12,7 +12,7 @@ Each midstone is a small end-to-end task with its own folder and README.
 | 01 | [Scope it: data plan for six business questions](01-scope-it/) | Requirements scoping, joins, metric definitions | 20 Nov 2026 |
 | 02 | [Prepare the data: profiling messy order data](02-prepare-the-data/) | Pandas, data profiling, data quality checks | 23 Nov 2026 |
 | 03 | [Clean one day: deduplicate, filter and fix formats](03-clean-one-day/) | Pandas, data cleaning, date parsing, validation | 24 Nov 2026 |
-| 04 | _topic_ | _skills_ | _Mon YYYY_ |
+| 04 | [Land the data: Unity Catalog setup and 7 Bronze tables](04-land-the-data/) | Databricks, Unity Catalog, volumes, PySpark, Spark SQL | 10 Dec 2026 |
 | 05 | _topic_ | _skills_ | _Mon YYYY_ |
 | 06 | _topic_ | _skills_ | _Mon YYYY_ |
 | 07 | _topic_ | _skills_ | _Mon YYYY_ |
