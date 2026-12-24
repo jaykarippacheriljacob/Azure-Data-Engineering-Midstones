@@ -63,6 +63,6 @@ These numbers are from raw Bronze, so they still include duplicate orders, unkno
 ## Files
 | File | What it does |
 |---|---|
-| `land_the_data.ipynb` | Databricks notebook: setup, unzip, file counts, Bronze load, checks and the three SQL questions |
+| `Midstone4JayKJacob.ipynb` | Databricks notebook: setup, unzip, file counts, Bronze load, checks and the three SQL questions |
 
 The raw dataset and the brief belong to the course provider and aren't included. No workspace address or token is stored here.

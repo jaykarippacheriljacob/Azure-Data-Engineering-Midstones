@@ -13,7 +13,7 @@ Each midstone is a small end-to-end task with its own folder and README.
 | 02 | [Prepare the data: profiling messy order data](02-prepare-the-data/) | Pandas, data profiling, data quality checks | 23 Nov 2026 |
 | 03 | [Clean one day: deduplicate, filter and fix formats](03-clean-one-day/) | Pandas, data cleaning, date parsing, validation | 24 Nov 2026 |
 | 04 | [Land the data: Unity Catalog setup and 7 Bronze tables](04-land-the-data/) | Databricks, Unity Catalog, volumes, PySpark, Spark SQL | 10 Dec 2026 |
-| 05 | _topic_ | _skills_ | _Mon YYYY_ |
+| 05 | [Apply the rules: Silver with quarantine and the first Gold table](05-apply-the-rules/) | PySpark, window functions, semi/anti joins, data quality, Silver and Gold layers | 13 Dec 2026 |
 | 06 | _topic_ | _skills_ | _Mon YYYY_ |
 | 07 | _topic_ | _skills_ | _Mon YYYY_ |
 | 08 | _topic_ | _skills_ | ⏳ Upcoming |
