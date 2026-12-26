@@ -15,7 +15,7 @@ Each midstone is a small end-to-end task with its own folder and README.
 | 04 | [Land the data: Unity Catalog setup and 7 Bronze tables](04-land-the-data/) | Databricks, Unity Catalog, volumes, PySpark, Spark SQL | 10 Dec 2026 |
 | 05 | [Apply the rules: Silver with quarantine and the first Gold table](05-apply-the-rules/) | PySpark, window functions, semi/anti joins, data quality, Silver and Gold layers | 13 Dec 2026 |
 | 06 | [Model the data: star schema with SCD type 1 and type 2 dimensions](06-model-the-data/) | Dimensional modelling, SCD type 1 and 2, Delta MERGE, time travel, views | 18 Dec 2026 |
-| 07 | _topic_ | _skills_ | _Mon YYYY_ |
+| 07 | [Run it daily: parameterised notebooks, Lakeflow jobs, backfill and schedule](07-run-it-daily/) | Lakeflow Jobs, task values, if/else and for-each tasks, replaceWhere, run logging | 18 Dec 2026 |
 | 08 | _topic_ | _skills_ | ⏳ Upcoming |
 | 09 | _topic_ | _skills_ | ⏳ Upcoming |
 | 10 | _topic_ | _skills_ | ⏳ Upcoming |
